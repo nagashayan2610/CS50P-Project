@@ -1,0 +1,6 @@
+Machine,Status,Temperature
+CNC,Idle,33
+Lathe,Idle,30
+Drill,Idle,30
+Milling,Idle,35
+Grinding,Idle,35
